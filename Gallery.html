@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery — 3 Dots Dental</title>
+<link rel="stylesheet" href="Style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-logo">
+    <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+    <span class="logo-text">3 Dots Dental</span>
+  </a>
+  <div class="nav-links">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="Services.html" class="nav-link">Services</a>
+    <a href="About.html" class="nav-link">About</a>
+    <a href="Gallery.html" class="nav-link active">Gallery</a>
+    <a href="Contact.html" class="nav-link">Contact</a>
+  </div>
+  <a href="Contact.html" class="nav-cta">Book Now</a>
+  <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <a href="Services.html">Services</a>
+  <a href="About.html">About</a>
+  <a href="Gallery.html">Gallery</a>
+  <a href="Contact.html">Contact</a>
+  <a href="Contact.html" class="mob-cta">Book Appointment</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1920&q=90')">
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content">
+    <p class="hero-eyebrow reveal-up">Visual Tour</p>
+    <h1 class="reveal-up delay-1">Our <em>Gallery</em></h1>
+    <p class="reveal-up delay-2">Our clinic, our team, and our beautiful transformations</p>
+  </div>
+</section>
+
+<!-- FILTER -->
+<div class="gallery-filter scroll-reveal">
+  <button class="filter-btn active" data-filter="all">All</button>
+  <button class="filter-btn" data-filter="clinic">Clinic</button>
+  <button class="filter-btn" data-filter="smiles">Smile Transformations</button>
+  <button class="filter-btn" data-filter="team">Our Team</button>
+  <button class="filter-btn" data-filter="tech">Technology</button>
+</div>
+
+<!-- GALLERY GRID -->
+<section class="gallery-section">
+  <div class="gallery-masonry" id="galleryGrid">
+    <div class="gallery-item scroll-reveal" data-cat="clinic">
+      <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=700&q=85" alt="Reception">
+      <div class="gallery-overlay"><span>Reception Area</span></div>
+    </div>
+    <div class="gallery-item tall scroll-reveal delay-1" data-cat="smiles">
+      <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=700&q=85" alt="Smile">
+      <div class="gallery-overlay"><span>Smile Makeover Result</span></div>
+    </div>
+    <div class="gallery-item scroll-reveal delay-2" data-cat="team">
+      <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=700&q=85" alt="Dr. Sarah">
+      <div class="gallery-overlay"><span>Dr. Sarah Al-Hassan</span></div>
+    </div>
+    <div class="gallery-item scroll-reveal" data-cat="tech">
+      <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=700&q=85" alt="Technology">
+      <div class="gallery-overlay"><span>3D Imaging Technology</span></div>
+    </div>
+    <div class="gallery-item tall scroll-reveal delay-1" data-cat="clinic">
+      <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=700&q=85" alt="Treatment Room">
+      <div class="gallery-overlay"><span>Treatment Suite</span></div>
+    </div>
+    <div class="gallery-item scroll-reveal delay-2" data-cat="smiles">
+      <img src="https://images.pexels.com/photos/3881449/pexels-photo-3881449.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Whitening">
+      <div class="gallery-overlay"><span>Teeth Whitening Result</span></div>
+    </div>
+    <div class="gallery-item scroll-reveal" data-cat="team">
+      <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=700&q=85" alt="Dr. Omar">
+      <div class="gallery-overlay"><span>Dr. Omar Farooq</span></div>
+    </div>
+    <div class="gallery-item scroll-reveal delay-1" data-cat="clinic">
+      <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=700&q=85" alt="Clinic">
+      <div class="gallery-overlay"><span>Consultation Room</span></div>
+    </div>
+    <div class="gallery-item tall scroll-reveal delay-2" data-cat="smiles">
+      <img src="https://images.pexels.com/photos/3845810/pexels-photo-3845810.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Braces">
+      <div class="gallery-overlay"><span>Orthodontic Transformation</span></div>
+    </div>
+    <div class="gallery-item scroll-reveal" data-cat="tech">
+      <img src="https://images.pexels.com/photos/3845758/pexels-photo-3845758.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Equipment">
+      <div class="gallery-overlay"><span>Advanced Equipment</span></div>
+    </div>
+    <div class="gallery-item scroll-reveal delay-1" data-cat="team">
+      <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=700&q=85" alt="Dr. Zara">
+      <div class="gallery-overlay"><span>Dr. Zara Siddiqui</span></div>
+    </div>
+    <div class="gallery-item scroll-reveal delay-2" data-cat="clinic">
+      <img src="https://images.pexels.com/photos/305568/pexels-photo-305568.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Clinic Interior">
+      <div class="gallery-overlay"><span>Clinic Interior</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button class="lb-close" id="lbClose">✕</button>
+  <button class="lb-prev" id="lbPrev">‹</button>
+  <button class="lb-next" id="lbNext">›</button>
+  <img src="" alt="" id="lbImg">
+  <p id="lbCaption"></p>
+</div>
+
+<!-- CTA BAND -->
+<section class="cta-band">
+  <div class="cta-inner scroll-reveal">
+    <p class="section-eyebrow">Your Turn</p>
+    <h2>Ready for Your<br><em>Transformation?</em></h2>
+    <p>Join thousands of happy patients who've transformed their smiles at 3 Dots.</p>
+    <a href="Contact.html" class="btn-gold">Book Your Consultation</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="nav-logo">
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        <span class="logo-text">3 Dots Dental</span>
+      </a>
+      <p>Where precision meets compassion.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Services</h5>
+      <a href="Services.html">Cosmetic Dentistry</a>
+      <a href="Services.html">Dental Implants</a>
+      <a href="Services.html">Orthodontics</a>
+    </div>
+    <div class="footer-col">
+      <h5>Clinic</h5>
+      <a href="About.html">About Us</a>
+      <a href="Gallery.html">Gallery</a>
+      <a href="Contact.html">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <p>123 Pearl Tower, Clifton<br>Karachi, Pakistan</p>
+      <p>+92 21 3456 7890</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 3 Dots Dental. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+<script>
+// Gallery filter
+const filterBtns = document.querySelectorAll('.filter-btn');
+const items = document.querySelectorAll('.gallery-item');
+filterBtns.forEach(btn => {
+  btn.addEventListener('click', () => {
+    filterBtns.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const filter = btn.dataset.filter;
+    items.forEach(item => {
+      if (filter === 'all' || item.dataset.cat === filter) {
+        item.style.display = '';
+        setTimeout(() => item.style.opacity = '1', 50);
+      } else {
+        item.style.opacity = '0';
+        setTimeout(() => item.style.display = 'none', 300);
+      }
+    });
+  });
+});
+
+// Lightbox
+const lightbox = document.getElementById('lightbox');
+const lbImg = document.getElementById('lbImg');
+const lbCaption = document.getElementById('lbCaption');
+let currentIndex = 0;
+const galleryImgs = Array.from(items);
+
+items.forEach((item, i) => {
+  item.addEventListener('click', () => {
+    const img = item.querySelector('img');
+    const cap = item.querySelector('.gallery-overlay span');
+    lbImg.src = img.src;
+    lbCaption.textContent = cap ? cap.textContent : '';
+    currentIndex = i;
+    lightbox.classList.add('active');
+  });
+});
+document.getElementById('lbClose').addEventListener('click', () => lightbox.classList.remove('active'));
+document.getElementById('lbNext').addEventListener('click', () => {
+  currentIndex = (currentIndex + 1) % galleryImgs.length;
+  const img = galleryImgs[currentIndex].querySelector('img');
+  lbImg.src = img.src;
+});
+document.getElementById('lbPrev').addEventListener('click', () => {
+  currentIndex = (currentIndex - 1 + galleryImgs.length) % galleryImgs.length;
+  const img = galleryImgs[currentIndex].querySelector('img');
+  lbImg.src = img.src;
+});
+lightbox.addEventListener('click', (e) => { if (e.target === lightbox) lightbox.classList.remove('active'); });
+</script>
+</body>
+</html>

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — 3 Dots Dental</title>
+<link rel="stylesheet" href="Style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-logo">
+    <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+    <span class="logo-text">3 Dots Dental</span>
+  </a>
+  <div class="nav-links">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="Services.html" class="nav-link">Services</a>
+    <a href="About.html" class="nav-link">About</a>
+    <a href="Gallery.html" class="nav-link">Gallery</a>
+    <a href="Contact.html" class="nav-link active">Contact</a>
+  </div>
+  <a href="Contact.html" class="nav-cta">Book Now</a>
+  <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <a href="Services.html">Services</a>
+  <a href="About.html">About</a>
+  <a href="Gallery.html">Gallery</a>
+  <a href="Contact.html">Contact</a>
+  <a href="Contact.html" class="mob-cta">Book Appointment</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero short" style="background-image:url('https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=1920&q=90')">
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content">
+    <p class="hero-eyebrow reveal-up">Reach Out</p>
+    <h1 class="reveal-up delay-1">Get in <em>Touch</em></h1>
+    <p class="reveal-up delay-2">We'd love to meet you and create your perfect smile</p>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact-section">
+  <div class="contact-grid">
+
+    <!-- FORM -->
+    <div class="contact-form-wrap scroll-reveal">
+      <p class="section-eyebrow">Book an Appointment</p>
+      <h2 class="section-title">Start Your<br><em>Journey Today</em></h2>
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label>First Name</label>
+            <input type="text" placeholder="Sarah" required>
+          </div>
+          <div class="form-group">
+            <label>Last Name</label>
+            <input type="text" placeholder="Khan" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="sarah@email.com" required>
+        </div>
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" placeholder="+92 300 0000000">
+        </div>
+        <div class="form-group">
+          <label>Service Interested In</label>
+          <select>
+            <option value="">Select a service...</option>
+            <option>Cosmetic Dentistry</option>
+            <option>Dental Implants</option>
+            <option>Orthodontics / Aligners</option>
+            <option>Teeth Whitening</option>
+            <option>General Check-Up</option>
+            <option>Root Canal</option>
+            <option>Emergency Care</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Preferred Date</label>
+          <input type="date">
+        </div>
+        <div class="form-group">
+          <label>Message (Optional)</label>
+          <textarea placeholder="Tell us about your dental concerns or questions..."></textarea>
+        </div>
+        <button type="submit" class="btn-primary full">Send Request →</button>
+      </form>
+      <div class="form-success" id="formSuccess">
+        <div class="success-icon">✓</div>
+        <h3>Request Sent!</h3>
+        <p>Thank you for reaching out. We'll confirm your appointment within 24 hours.</p>
+      </div>
+    </div>
+
+    <!-- INFO -->
+    <div class="contact-info scroll-reveal delay-1">
+      <div class="info-block">
+        <h4>Visit Us</h4>
+        <p>123 Pearl Tower, Block 5<br>Clifton, Karachi 75600<br>Pakistan</p>
+      </div>
+      <div class="info-block">
+        <h4>Call Us</h4>
+        <p><a href="tel:+922134567890">+92 21 3456 7890</a></p>
+        <p><a href="tel:+923001234567">+92 300 123 4567</a> (Emergency)</p>
+      </div>
+      <div class="info-block">
+        <h4>Email Us</h4>
+        <p><a href="mailto:hello@3dotsdental.com">hello@3dotsdental.com</a></p>
+        <p><a href="mailto:appointments@3dotsdental.com">appointments@3dotsdental.com</a></p>
+      </div>
+      <div class="info-block">
+        <h4>Opening Hours</h4>
+        <div class="hours-table">
+          <div class="hours-row"><span>Monday – Friday</span><span>9:00 AM – 8:00 PM</span></div>
+          <div class="hours-row"><span>Saturday</span><span>9:00 AM – 6:00 PM</span></div>
+          <div class="hours-row"><span>Sunday</span><span>10:00 AM – 4:00 PM</span></div>
+        </div>
+      </div>
+      <div class="info-block">
+        <h4>Emergency Line</h4>
+        <p class="emergency-tag">24/7 Emergency: <strong>+92 300 123 4567</strong></p>
+      </div>
+      <div class="clinic-img-preview">
+        <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=700&q=85" alt="Our Clinic">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- MAP PLACEHOLDER -->
+<div class="map-section scroll-reveal">
+  <div class="map-placeholder">
+    <div class="map-pin">📍</div>
+    <h4>3 Dots Dental</h4>
+    <p>123 Pearl Tower, Clifton, Karachi</p>
+    <a href="https://maps.google.com" target="_blank" class="btn-outline">Open in Google Maps →</a>
+  </div>
+</div>
+
+<!-- FAQ -->
+<section class="faq-section">
+  <div class="container">
+    <p class="section-eyebrow scroll-reveal center">Quick Answers</p>
+    <h2 class="section-title scroll-reveal delay-1 center">Frequently Asked<br><em>Questions</em></h2>
+    <div class="faq-list">
+      <div class="faq-item scroll-reveal">
+        <button class="faq-q">Do you accept insurance? <span>+</span></button>
+        <div class="faq-a"><p>Yes, we work with all major insurance providers in Pakistan. Our reception team will help verify your coverage before your appointment.</p></div>
+      </div>
+      <div class="faq-item scroll-reveal delay-1">
+        <button class="faq-q">How do I know which treatment is right for me? <span>+</span></button>
+        <div class="faq-a"><p>Book a free consultation! Our team will assess your dental health, understand your goals, and recommend the most suitable treatment plan for your needs and budget.</p></div>
+      </div>
+      <div class="faq-item scroll-reveal delay-2">
+        <button class="faq-q">How long does a teeth whitening session take? <span>+</span></button>
+        <div class="faq-a"><p>Our in-office whitening sessions take approximately 60–90 minutes and can brighten your smile by up to 10 shades in a single visit.</p></div>
+      </div>
+      <div class="faq-item scroll-reveal">
+        <button class="faq-q">Is dental implant surgery painful? <span>+</span></button>
+        <div class="faq-a"><p>Implant surgery is performed under local anesthesia, so you'll feel no pain during the procedure. Post-procedure discomfort is mild and manageable with prescribed medication.</p></div>
+      </div>
+      <div class="faq-item scroll-reveal delay-1">
+        <button class="faq-q">Do you offer payment plans? <span>+</span></button>
+        <div class="faq-a"><p>Yes! We offer flexible installment plans for major treatments. Ask our team about our 0% interest financing options available for qualified patients.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="nav-logo">
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        <span class="logo-text">3 Dots Dental</span>
+      </a>
+      <p>Where precision meets compassion.</p>
+      <div class="socials">
+        <a href="#" class="social-link" aria-label="LinkedIn">
+          <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+            <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zM4.943 13.394V6.169H2.542v7.225zM3.742 5.182c.837 0 1.358-.554 1.358-1.248-.015-.71-.521-1.248-1.343-1.248S2.4 3.224 2.4 3.934c0 .694.52 1.248 1.327 1.248zm9.65 8.212V9.359c0-2.16-1.151-3.165-2.688-3.165-1.239 0-1.793.681-2.104 1.16v.023h-.015a5.5 5.5 0 0 1 .015-.023V6.169H6.2c.03.785 0 7.225 0 7.225h2.4V9.359c0-.216.016-.432.08-.587.174-.431.57-.878 1.235-.878.87 0 1.22.663 1.22 1.634v3.866z"/>
+          </svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Facebook">
+          <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+            <path d="M16 8.049C16 3.603 12.418 0 8 0S0 3.603 0 8.049c0 4.017 2.926 7.347 6.75 7.951v-5.625H4.719V8.049H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.792.157 1.792.157v1.98h-1.01c-.994 0-1.304.621-1.304 1.258v1.51h2.219l-.355 2.326H9.25V16C13.074 15.396 16 12.066 16 8.049"/>
+          </svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Instagram">
+          <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+            <path d="M8 0C5.826 0 5.556.01 4.703.048c-.85.038-1.432.173-1.94.37a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .423 2.758c-.197.51-.332 1.09-.37 1.94C.009 5.555 0 5.827 0 8c0 2.173.01 2.444.048 3.297.038.85.173 1.432.37 1.94.205.527.478.973.923 1.417.444.445.89.718 1.417.923.51.197 1.09.332 1.94.37C5.555 15.991 5.827 16 8 16c2.173 0 2.444-.01 3.297-.048.85-.038 1.432-.173 1.94-.37a3.9 3.9 0 0 0 1.417-.923 3.9 3.9 0 0 0 .923-1.417c.197-.51.332-1.09.37-1.94.039-.853.048-1.124.048-3.297 0-2.173-.01-2.444-.048-3.297-.038-.85-.173-1.432-.37-1.94a3.9 3.9 0 0 0-.923-1.417 3.9 3.9 0 0 0-1.417-.923c-.51-.197-1.09-.332-1.94-.37C10.445.009 10.173 0 8 0m0 1.441c2.136 0 2.389.008 3.232.046.779.036 1.201.166 1.481.275.37.143.634.315.912.593.278.278.45.542.593.912.109.28.24.702.275 1.481.038.843.046 1.096.046 3.232s-.008 2.389-.046 3.232c-.036.779-.166 1.201-.275 1.481a2.45 2.45 0 0 1-.593.912 2.45 2.45 0 0 1-.912.593c-.28.109-.702.24-1.481.275-.843.038-1.096.046-3.232.046s-2.389-.008-3.232-.046c-.779-.036-1.201-.166-1.481-.275a2.45 2.45 0 0 1-.912-.593 2.45 2.45 0 0 1-.593-.912c-.109-.28-.24-.702-.275-1.481C1.45 10.389 1.442 10.136 1.442 8s.008-2.389.046-3.232c.036-.779.166-1.201.275-1.481.143-.37.315-.634.593-.912.278-.278.542-.45.912-.593.28-.109.702-.24 1.481-.275.843-.038 1.096-.046 3.232-.046m0 2.451A4.108 4.108 0 1 0 8 12.108 4.108 4.108 0 0 0 8 3.892m0 6.775A2.667 2.667 0 1 1 8 5.333a2.667 2.667 0 0 1 0 5.334m5.23-7.37a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5>Services</h5>
+      <a href="Services.html">Cosmetic Dentistry</a>
+      <a href="Services.html">Dental Implants</a>
+      <a href="Services.html">Orthodontics</a>
+      <a href="Services.html">Teeth Whitening</a>
+    </div>
+    <div class="footer-col">
+      <h5>Clinic</h5>
+      <a href="About.html">About Us</a>
+      <a href="Gallery.html">Gallery</a>
+      <a href="Contact.html">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <p>123 Pearl Tower, Clifton<br>Karachi, Pakistan</p>
+      <p>+92 21 3456 7890</p>
+      <p>hello@3dotsdental.com</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 3 Dots Dental. All rights reserved.</p>
+    <p>Privacy Policy · Terms of Service</p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+<script>
+// FAQ accordion
+document.querySelectorAll('.faq-q').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const item = btn.closest('.faq-item');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  });
+});
+// Form submit
+document.getElementById('contactForm').addEventListener('submit', (e) => {
+  e.preventDefault();
+  document.getElementById('contactForm').style.display = 'none';
+  document.getElementById('formSuccess').style.display = 'flex';
+});
+</script>
+</body>
+</html>
